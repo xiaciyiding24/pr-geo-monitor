@@ -1,0 +1,6 @@
+display_name: 网络公关新闻稿与GEO监控
+short_description: 监控新闻稿在搜索引擎、权威媒体、自媒体、AI平台的收录与命中，产出图文Word报告与推广优化方案
+brand_color: "#1F4E79"
+default_prompt: 监控这篇新闻稿的全网收录与 AI 平台 GEO 命中情况
+policy:
+  allow_implicit_invocation: true
