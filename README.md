@@ -25,3 +25,6 @@ v*_验证报告.md     # 版本验证记录(v1.5/v1.6/v1.9)
 ## License
 
 MIT
+## English
+
+**PR newswire indexing & GEO monitor (v1.9.0).** Given article links/titles/text/keywords in any combination (multi-link, multi-target supported), detects nationwide indexing and AI-platform hits: search-engine indexing (Baidu/Bing/Sogou/360), 15 national authoritative media (Xinhua, People's Daily, CCTV...), 52 vertical financial media (Shanghai Securities News, 21st Century Business Herald, Yicai, Caixin...), plus generative-engine citations. Imports Word/Excel/CSV/JSON and images via OCR.
