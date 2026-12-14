@@ -1,5 +1,17 @@
 # pr-geo-monitor
 
+<a id="top"></a>
+
+![封面：公关收录 与 GEO 监控 — PR & GEO Monitor](assets/cover.png)
+
+> **中文** · 搜索收录、权威媒体、财经媒体与 AI 引用，多格式输入，一站式看全网扩散。
+>
+> **English** · Monitor press-release indexing and generative-engine visibility across search engines, 15 authoritative outlets, 52 financial media and AI platforms — with multi-format inputs and reports.
+
+**中文** · [English](#english)
+
+---
+
 网络公关新闻稿与 GEO 监控（v1.9.0）。输入文章链接/标题/正文/关键词（任意组合，支持多链接多目标），自动检测新闻稿的**全网收录与 AI 平台命中情况**。
 
 ## 监控范围
@@ -28,3 +40,5 @@ MIT
 ## English
 
 **PR newswire indexing & GEO monitor (v1.9.0).** Given article links/titles/text/keywords in any combination (multi-link, multi-target supported), detects nationwide indexing and AI-platform hits: search-engine indexing (Baidu/Bing/Sogou/360), 15 national authoritative media (Xinhua, People's Daily, CCTV...), 52 vertical financial media (Shanghai Securities News, 21st Century Business Herald, Yicai, Caixin...), plus generative-engine citations. Imports Word/Excel/CSV/JSON and images via OCR.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>

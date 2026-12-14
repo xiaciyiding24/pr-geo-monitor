@@ -40,6 +40,7 @@ DELIVERY_EXTS = CODE_EXTS + (
     ".db", ".sqlite", ".sqlite3", ".log", ".tmp", ".bak", ".swp", ".zip",
     ".docx", ".xlsx", ".png", ".jpg", ".jpeg", ".bmp", ".webp", ".pdf")
 USER_DB_FILES = ("data/monitor.db",)  # 用户历史：只报不删
+DOC_ASSET = "assets/cover.png"  # README 功能配图：唯一豁免的文档资产
 
 CMD_CLEAN = "python scripts/cleanup_cache.py"
 CMD_ALL = "python scripts/cleanup_cache.py --all"
@@ -111,6 +112,8 @@ def scan():
         for f in files:
             p = os.path.join(base, f)
             rel = _rel(p)
+            if rel == DOC_ASSET:
+                continue
             if rel in USER_DB_FILES:
                 out.append((p, rel, "用户历史（禁入包）", CMD_MOVE_OUT))
             elif f.endswith(CODE_EXTS) or rel in RUNTIME_FILES:

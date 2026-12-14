@@ -6,31 +6,8 @@ description_zh: "网络公关新闻稿与 GEO 监控：输入文章链接/标题
 description_en: "PR & GEO monitoring for online press releases: ingest article URLs/titles/keywords (any combination, multiple links & targets), cross-search-engine spread probing across 30+ finance and tech domains (Google/Bing/Baidu/WeChat/Zhihu/Douyin/Xiaohongshu/Bilibili etc.), view-count capture with fluctuation tracking, Word/Excel report export, four-tier citation lineage with three-tier graceful broadcast (strong hit skips re-check / broad sweep / anomaly degrade) plus a CDP humanization layer; zero manual intervention on match misses. v1.8 hardens verdict integrity: real TLS verification by default, bounded retry for transient failures, and channel errors recorded as error instead of a false not-indexed verdict. v1.9 adds monitored-keyword statistics (mentions/coverage/SOV/co-occurrence), sentiment & graded alerts on AI answers, aligned trend metrics, and JSON/CSV/XLSX/DOCX analysis exports."
 version: 1.9.0
 description: >
-  网络公关新闻稿与GEO监控（v1.9.0）。输入文章链接/标题/正文/关键词（任意组合，支持多个链接多目标），
-  支持 Word/Excel/CSV/JSON/图片（OCR）多格式导入，
-  自动检测新闻稿的全网收录与AI平台命中情况：①搜索引擎收录（百度/必应/搜狗/360）；
-  ②全国权威媒体15家（新华网/人民网/央视网/光明网/中国新闻网/新京报/羊城晚报/澎湃/经济日报等）；
-  ③垂直财经媒体52家（上海证券报/中国证券报/中国基金报/证券时报/21世纪经济报道/第一财经/每经/财新/财经网/财联社/Wind资讯/
-  经济参考报/金融投资报/期货日报/华尔街见闻/蓝鲸财经/和讯/金融界/中金在线/证券之星/全景网/FT中文网/智通财经/格隆汇/36氪/虎嗅/钛媒体/亿欧等，v1.6 补全 30 家）；
-  ④地区主流媒体27家（北京日报/上观新闻/南方日报/潮新闻/红星新闻/极目新闻等 14 省市，--regions 按需启用）；
-  ⑤自媒体平台10个（微信公众号/微博/抖音/小红书/快手/B站/知乎/头条/百家号/视频号）——v1.1 起抖音/小红书/快手/知乎/头条升级为
-  webbridge 真实浏览器（登录态）站内直搜，失败自动降级百度侧写；
-  ⑥AI平台GEO检测16家（豆包/DeepSeek/Kimi/腾讯元宝/智谱清言/扣子/百川智能/零一万物/文心一言/通义千问/纳米AI/讯飞星火
-  + 国际4家 ChatGPT/Perplexity/Gemini/Copilot）——
-  指纹句提问法+CDP 拟人化真人浏览器操作（v1.6 humanize 层：逐字抖动输入/贝塞尔曲线点击/分段滚动/阅读停顿，可信事件过 isTrusted 校验）+三值命中判定（防同源通稿数据幻觉）。
-  v1.4 新增：三层渠道名单用户自维护（customize 增删/启停新闻媒体网站·自媒体平台·GEO AI平台，落盘 data/user_channels.json）；
-  定时监控升级为落盘任务库（jobs add/list/run/watch，支持“每天9点/每2小时”友好表达式，多目标多频率长期监控）。
-  v1.6 新增：财经媒体名单补全 30 家（22→52，渠道口径 91/64→121/94）；媒体层"广撒网"预检（一次泛查域名映射回名单，
-  请求量随转载广度而非名单规模增长，强命中免 site: 复查）；浏览器拟人化操作层接入 AI 探测/站内直搜/必应检测三处。
-  产出图文并茂Word报告（中文字体/表格/图表零报错，含站内直搜截图佐证与量化分析章节）+ Excel全量明细附表（含GEO评分卡）
-  + 分优先级推广优化方案（收录补投/GEO漏损修复/高效渠道复制/错峰投放/地区媒体补位/负面舆情应对/复测节奏）。
-  增值能力：情感分析（负面预警标红）、发布时间/阅读量/播放量抓取（B站播放量、登录态平台如实标注）、
-  GEO量化评分卡（0-100分）+投放→GEO效果交叉验证、SQLite历史对比+定时监控+趋势图。
-
-  触发词：新闻稿监控 / 公关监控 / 舆情监控 / GEO监控 / GEO检测 / AI平台收录 / AI平台命中率 / 大模型品牌检测 /
-  品牌AI可见性 / 新闻稿收录检测 / 媒体收录监控 / 通稿传播追踪 / 公关报告 / 负面舆情检测 /
-  豆包检测 / Kimi收录 / DeepSeek收录 / 元宝检测 / 公关效果评估 / 传播监控 / 抖音小红书收录 / 站内直搜 /
-  自定义监控名单 / 添加监控媒体 / 定时监控 / pr-geo
+  网络公关舆情与GEO监控（v1.9.0）。输入文章链接、标题、正文或关键词（可多链接多目标），检测全网搜索收录、权威媒体与财经媒体转载及AI平台GEO引用（含AI平台GEO检测16家），支持多格式导入、阅读量抓取与波动跟踪，输出Word/Excel/JSON/CSV/XLSX/DOCX报告；内置引用溯源、三级降级广播、拟人化浏览器、关键词提及/覆盖/SOV/共现与情感预警分析。
+  触发词：新闻稿监控、公关监控、舆情监控、GEO监控、GEO检测、AI平台收录、AI平台命中率、品牌AI可见度、新闻稿收录检测、媒体收录监控、通稿传播追踪、公关报告、负面舆情检测、公关效果评估、抖音小红书收录、站内直搜、自定义监控名单、定时监控、pr-geo。
 allowed-tools: Read, Write, Bash, WebFetch, AskUserQuestion
 ---
 
