@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/pr-geo-monitor。阅读 SKILL.md 后，用 pr-geo-monitor 监测这篇新闻稿的全网收录和 AI 平台引用。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/pr-geo-monitor.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：Python · 支持 URL / PDF / 文本 / 图片 · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 网络公关新闻稿与 GEO 监控（v1.9.0）。输入文章链接/标题/正文/关键词（任意组合，支持多链接多目标），自动检测新闻稿的**全网收录与 AI 平台命中情况**。
 
 ## 监控范围
