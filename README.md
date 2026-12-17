@@ -4,9 +4,9 @@
 
 ![封面：公关收录 与 GEO 监控 — PR & GEO Monitor](assets/cover.png)
 
-> **中文** · 搜索收录、权威媒体、财经媒体与 AI 引用，多格式输入，一站式看全网扩散。
+> **中文** · 公关稿收录与 GEO 监控：4 个搜索引擎 + 15 家权威媒体 + 52 家财经媒体 + AI 平台引用检测，导出 Word / Excel
 >
-> **English** · Monitor press-release indexing and generative-engine visibility across search engines, 15 authoritative outlets, 52 financial media and AI platforms — with multi-format inputs and reports.
+> **English** · PR newswire indexing and GEO monitor: 4 search engines, 15 authoritative outlets, 52 financial media plus AI-platform citation checks; Word / Excel export
 
 **中文** · [English](#english)
 
