@@ -9,6 +9,8 @@ description: >
   网络公关舆情与GEO监控（v1.9.0）。输入文章链接、标题、正文或关键词（可多链接多目标），检测全网搜索收录、权威媒体与财经媒体转载及AI平台GEO引用（含AI平台GEO检测16家），支持多格式导入、阅读量抓取与波动跟踪，输出Word/Excel/JSON/CSV/XLSX/DOCX报告；内置引用溯源、三级降级广播、拟人化浏览器、关键词提及/覆盖/SOV/共现与情感预警分析。
   触发词：新闻稿监控、公关监控、舆情监控、GEO监控、GEO检测、AI平台收录、AI平台命中率、品牌AI可见度、新闻稿收录检测、媒体收录监控、通稿传播追踪、公关报告、负面舆情检测、公关效果评估、抖音小红书收录、站内直搜、自定义监控名单、定时监控、pr-geo。
 allowed-tools: Read, Write, Bash, WebFetch, AskUserQuestion
+license: MIT
+author: "Skill of Me"
 ---
 
 # 网络公关新闻稿与 GEO 监控（v1.9.0）
